@@ -57,3 +57,41 @@ tr: table row
 th: table head
 td: table data
 col span
+
+
+
+# git steps
+
+
+
+// git initializtion
+git init
+
+//git staged/add
+
+//to stage all
+git add .
+
+//to stage only one file
+git add index.html
+
+//commit message
+git commit -m "Commit messages"
+
+//Push it in remote
+git push origin branchName
+
+git push origin fourth-day
+
+--- it will create a Pull Request (PR)
+--- Merge it with main in online/remote
+--- this will push the changes to main branch
+
+
+## pull the online main changes to local
+
+// Jump to main branch
+git checkout main
+
+// pull the changes from the origin
+git pull origin main
