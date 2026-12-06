@@ -25,4 +25,35 @@ Note Day 2-------------
     </body>
  </html>
 
+ <p> </p> : paragraph
  self closing tag
+    <br> :line break
+
+arrtibutes
+        <a href="https://www.google.com/"> google </a> : in same tab
+        <a href="https://www.google.com/" target="_blank"> google </a> :in new bab
+        <img src="./images/potato.jpg" alt=""> : relative
+
+        <img src="./images/potato.jpg" height="100" width="100" alt="">
+
+    <img loading="lazy">
+    <img loading=""
+
+   css--------------
+   inline:         <img src="./images/Moon.jpg" height="200" width="100" alt="" style="object-fit: cover;">
+                  <img src="./images/Moon.jpg" height="200" width="100" alt="" style="object-fit: contain;">
+         contain: logo
+   external
+   internal
+
+
+   1 REm = 16 px (we use REM)
+
+Box Model:  T R B L 
+
+favicon generator: to generate diff size icon
+
+tr: table row
+th: table head
+td: table data
+col span

@@ -1,17 +1,112 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
+<head> <style> h2 {
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif, Arial, sans-serif;
+    color: paleturquoise; }</style>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-</head>
+
+    <link rel="stylesheet" href="./css/style.css">
+
+    <style>
+        h5{
+            color: lavender;
+        }
+
+            /* Styling paragraph using IDs */
+
+    #para1 {
+        color: red;
+    }
+    #para2 {
+        color: blueviolet;
+    }
+    #para3 {
+        color: green;
+    }
+    #para4 {
+        color: orange;
+    }
+    #para5 {
+        color: orchid;
+    }
+
+    .text-bold {
+      font-weight: bold;
+    }
+
+    .italic {
+      font-style: italic;
+    }
+
+    .card {
+      border: 1px solid red;
+      border-radius: 4px;
+      width: 200px;
+      text-align: center;
+    }
+
+    .card-name,
+    .card-category {
+      font-weight: bold;
+    }
+
+    .card-animal .card-name {
+      color: aqua;
+    }
+    .card-bird .card-name{
+      color: chartreuse;
+    }
+
+    </style>
+</head> 
 <body>
+  <nav>
+    <a href="./about-me.html" title="About Me">About Me</a> <br>
+  </nav>
+
     Learning webpage
-    <h1> first heading </h1>
+    <h1 style="color: palegreen; font-family: 'Courier New', Courier, monospace; font-size: 40px;"> first heading </h1>
     <h2> second heading </h2>
     <h3> third heading </h3>
     <h4> fourth heading </h4>
     <h5> fifth heading </h5>
     <h6> sixth heading </h6>
+
+    <p> this is &nbsp; web dev class <br> which is</p>
+    <p>very      fun</p>
+
+    <a href="https://www.google.com/"> google </a> <br>
+    <a href="https://www.google.com/" target="_blank"> google </a> <br>
+
+    <img src="./images/potato.jpg" height="100" width="100" alt="">
+    <img src="./images/car.jpg" height="100" width="100" alt="">
+    <img src="./images/cars.jpg" height="100" width="100" alt="">
+    <img src="./images/Cat.jpg" height="100" width="100" alt="">
+    <img src="./images/mon.jpg" height="100" width="100" alt="">
+    <img loading="lazy">
+    <img src="./images/Moon.jpg" height="100" width="100" alt=""><br>
+
+    <img src="./images/Moon.jpg" height="200" width="100" alt="">
+    <img src="./images/Moon.jpg" height="200" width="100" alt="" style="object-fit: cover;">
+    <img src="./images/Moon.jpg" height="200" width="100" alt="" style="object-fit: contain;">
+
+    <p style="color:hotpink;">This is pink colour</p>
+
+      <div class="card card-animal">
+    <div class="content">
+      <p class="card-name">puppy</p>
+      <p clas="card-category">animal</p>
+    </div>
+  </div>
+
+  <div class="card card-bird">
+    <div class="content">
+      <p class="card-name">peacock</p>
+      <p clas="card-category">bird</p>
+    </div>
+  </div>
+
 </body>
 </html>

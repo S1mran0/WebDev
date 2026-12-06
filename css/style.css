@@ -1,0 +1,43 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+       --color-begie: #FBEBDA;
+       --color-pink: #F8BED7;
+       --color-thanos: #C092AD;
+    }
+      
+        body {
+            font-family: monospace;
+            background-color: var(--color-begie);
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+            font-family:cursive;
+            color: rgb(162, 38, 96);
+            font-size: medium;
+            text-decoration: underline dotted;
+        }
+
+        ul, ol {
+            padding-left: 28px;
+        }
+
+        ol{
+            list-style-type: lower-latin;
+        }
+        ol li::first-letter {
+            text-transform: uppercase;
+            font-size: 1.5em;
+            font-weight: bold;
+            color: var(--color-pink);
+
+        }
