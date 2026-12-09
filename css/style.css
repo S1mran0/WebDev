@@ -41,3 +41,6 @@
             color: var(--color-pink);
 
         }
+svg{
+    fill: darkblue;
+}
