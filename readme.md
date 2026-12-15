@@ -95,3 +95,13 @@ git checkout main
 
 // pull the changes from the origin
 git pull origin main
+
+<p> block element (nesting)
+<span> in line element (no nesting) 
+   exception <a> in line element but nesting
+symmantic error
+
+display properties:
+   display: flex;
+
+   nav menu
